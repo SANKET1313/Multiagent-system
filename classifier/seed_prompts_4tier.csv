@@ -1,0 +1,137 @@
+prompt,complexity
+"Hi",SIMPLE
+"Hello, how are you today?",SIMPLE
+"Thanks!",SIMPLE
+"What is the capital of France?",SIMPLE
+"What is the capital of Australia?",SIMPLE
+"What is the boiling point of water in Celsius?",SIMPLE
+"What does HTTP stand for?",SIMPLE
+"What does SQL stand for?",SIMPLE
+"Define photosynthesis in one sentence.",SIMPLE
+"Give a one-line definition of recursion.",SIMPLE
+"Who wrote Pride and Prejudice?",SIMPLE
+"Who painted the Mona Lisa?",SIMPLE
+"What is 15 multiplied by 12?",SIMPLE
+"What is 2 + 2?",SIMPLE
+"What is the square root of 144?",SIMPLE
+"Convert 100 USD to EUR roughly.",SIMPLE
+"Say hello in Spanish and Japanese.",SIMPLE
+"Translate good morning to French.",SIMPLE
+"List three primary colors.",SIMPLE
+"Name the five oceans.",SIMPLE
+"Name two renewable energy sources.",SIMPLE
+"What year did World War II end?",SIMPLE
+"What is the chemical symbol for gold?",SIMPLE
+"How many days are in a leap year?",SIMPLE
+"What port does HTTPS use by default?",SIMPLE
+"What port does SSH use?",SIMPLE
+"What is the currency of Japan?",SIMPLE
+"What is the largest planet in our solar system?",SIMPLE
+"List three fruits rich in vitamin C.",SIMPLE
+"Give me a synonym for happy.",SIMPLE
+"Rewrite politely: Send me the file now.",SIMPLE
+"Fix the grammar: He go to school yesterday.",SIMPLE
+"Classify sentiment as positive or negative: The battery lasts all week!",SIMPLE
+"Extract the email address from: Reach Alice at alice@example.com.",SIMPLE
+"Write a short haiku about autumn leaves.",SIMPLE
+"Write a polite out-of-office auto-reply in two sentences.",SIMPLE
+"Name three HTTP status codes.",SIMPLE
+"What does DNS stand for?",SIMPLE
+"Spell check this sentence: Recieve the packge tomorrow.",SIMPLE
+"What is the freezing point of water in Kelvin?",SIMPLE
+"Give an antonym for ephemeral.",SIMPLE
+"Name three cloud providers.",SIMPLE
+"Give two examples of relational databases.",SIMPLE
+"Summarize in one sentence: Python was created by Guido van Rossum.",SIMPLE
+"Compare REST and GraphQL for a mobile backend focusing on caching and payload size.",MEDIUM
+"Explain how exponential backoff with jitter prevents thundering herd problems.",MEDIUM
+"Write a Python function to validate email addresses using regex and include two unit test cases.",MEDIUM
+"Extract company name, invoice total, and due date from this text into valid JSON.",MEDIUM
+"Write a SQL query to find the top 5 customers by total spend over the last 90 days joining orders and customers.",MEDIUM
+"Summarize the customer support email in 3 bullet points and highlight the requested refund amount.",MEDIUM
+"Convert this CSV snippet into a JSON array of objects with fields name, role, and department.",MEDIUM
+"Refactor this Python loop to a list comprehension and explain why it helps: ```python\nout = []\nfor x in items:\n    if x > 0:\n        out.append(x * 2)\n```",MEDIUM
+"Compare PostgreSQL and SQLite for an MVP API service with 4 pros and cons each.",MEDIUM
+"Explain the differences between Logistic Regression and Random Forest for tabular classification.",MEDIUM
+"Write a Dockerfile for a FastAPI app using python:3.12-slim and a non-root user exposing port 8000.",MEDIUM
+"Parse this server log line into JSON containing timestamp, severity, service, and message.",MEDIUM
+"Explain how JWT refresh token rotation works and list 3 security best practices.",MEDIUM
+"Write a Python helper to compute P95 latency from a list of floats without external packages.",MEDIUM
+"Compare Docker Compose and Kubernetes for a 3-service prototype.",MEDIUM
+"Write a Pydantic v2 model ensuring start_date is strictly before end_date.",MEDIUM
+"Debug why this async Python function blocks the event loop and fix it with httpx.",MEDIUM
+"Explain precision, recall, and macro F1 on imbalanced datasets with a short numeric example.",MEDIUM
+"Write a SQLAlchemy 2.0 query aggregating daily request count and cost grouped by provider.",MEDIUM
+"Explain how SQLite WAL mode improves concurrency under mixed FastAPI reads and writes.",MEDIUM
+"Write a bash script that checks disk usage and alerts if any mount exceeds 85 percent.",MEDIUM
+"Generate 5 realistic QA test cases for a password reset flow formatted as a markdown table.",MEDIUM
+"Compare Redis and in-memory LRU caching for a single-instance web backend.",MEDIUM
+"Write a JavaScript debounce helper with TypeScript types and JSDoc comments.",MEDIUM
+"Draft a 3-paragraph release announcement highlighting YAML routing and cost dashboards.",MEDIUM
+"Explain how TLS 1.3 handshake reduces setup latency compared to TLS 1.2.",MEDIUM
+"Write a GitHub Actions workflow YAML to run pytest and ruff on pull requests.",MEDIUM
+"Compare Anthropic Claude, OpenAI GPT, and local Ollama models on latency, cost, and privacy.",MEDIUM
+"Write a pytest unit test using monkeypatch to test HTTP client timeouts.",MEDIUM
+"Summarize these 4 bug reports and group them by backend subsystem.",MEDIUM
+"Extract skills, years of experience, and education from this resume snippet into JSON.",MEDIUM
+"Write a Python function to redact secret keys recursively from nested dictionaries.",MEDIUM
+"Compare L1 and L2 regularization in linear models and when each should be preferred.",MEDIUM
+"Design a YAML configuration schema for rate limiting per API tier with sensible defaults.",MEDIUM
+"Explain the trade-offs between synchronous and asynchronous quality verification in a gateway.",MEDIUM
+"Write a SQL migration adding indexes on created_at and prompt_hash without locking reads.",MEDIUM
+"Parse these three customer reviews and summarize key complaints with sentiment scores in JSON.",MEDIUM
+"Explain how React state batching works vs Streamlit script reruns with practical examples.",MEDIUM
+"Write an async retry wrapper in Python with exponential backoff for HTTP 429 and 5xx errors.",MEDIUM
+"Compare macro-averaging vs weighted-averaging for multi-class classifier evaluation.",MEDIUM
+"Extract product SKU, quantity, and address from this order email in structured JSON.",MEDIUM
+"Summarize this quarterly update into an executive brief with Wins, Risks, and Next Steps.",MEDIUM
+"Build a complete FastAPI backend service with SQLAlchemy models, Alembic migrations, Redis sliding-window rate limiting, JWT auth, and Docker Compose orchestration.",COMPLEX
+"Architect a multi-tenant LLM routing gateway microservices platform step-by-step covering API gateway, worker queues, PostgreSQL schema, telemetry pipeline, security boundaries, and rollback strategy.",COMPLEX
+"Debug and refactor this asynchronous asyncio and SQLAlchemy pipeline suffering from database lock contention, orphaned tasks, and silent exception swallowing; fix all concurrency bugs and add tests.",COMPLEX
+"Implement a complete multi-criteria routing optimizer in Python balancing capability alignment, token cost, historical P95 latency, health checks, strict budget constraints, fallback chains, and unit tests.",COMPLEX
+"Build an end-to-end active learning pipeline in scikit-learn extracting TF-IDF and structural features, running 5-fold stratified cross-validation, tracking drift metrics, and enforcing non-regression promotion gates.",COMPLEX
+"Audit this multi-file FastAPI application for SSRF via configurable base URLs, SQL injection, secret leakage, PII logging exposure, admin authorization bypass, and output structured JSON remediation patches.",COMPLEX
+"Synthesize a zero-downtime migration plan from single-node SQLite to replicated PostgreSQL and Redis Streams workers addressing dual-write verification, idempotent consumers, dead-letter queues, and rollback scripts.",COMPLEX
+"Implement a distributed asyncio rate limiter and circuit breaker handling per-tenant token buckets, half-open recovery probes, jittered backoff, thread-safe transitions, and race-condition mitigation.",COMPLEX
+"Create a full ETL telemetry pipeline ingesting raw gateway logs, deduplicating by correlation ID, computing rolling P95 latencies and counterfactual baseline savings, and validating invariants against SQLite aggregates.",COMPLEX
+"Refactor a legacy synchronous Flask monolith into an async FastAPI modular monolith using repository pattern, dependency injection, WAL-mode SQLite persistence, structured logging, and multi-stage Dockerfile.",COMPLEX
+"Evaluate this Terraform and Kubernetes deployment set across IAM least privilege, network policies, pod disruption budgets, secret encryption, and autoscaling thresholds, returning prioritized JSON fixes.",COMPLEX
+"Write a complete pytest integration and load harness simulating 429 rate limits, socket timeouts, invalid JSON outputs, cross-provider failover, and asserting exact state across six relational tables.",COMPLEX
+"Build a streaming SSE gateway adapter bridging FastAPI and LiteLLM Router that propagates mid-stream failures cleanly to fallback models, tracks incremental token counts, and prevents duplicate cost records.",COMPLEX
+"Extract and reconcile conflicting functional requirements across four technical specifications, build a dependency DAG, flag hidden compliance risks, and generate an engineering roadmap in JSON.",COMPLEX
+"Design and implement an end-to-end automated quality verification and bounded escalation subsystem combining JSON schema validation, deterministic structural checks, optional judge scoring, and audit tracing.",COMPLEX
+"Implement a full CI/CD release pipeline with canary deployments, synthetic health probes, automated rollback triggers on elevated P95 latency, database schema compatibility checks, and secret rotation.",COMPLEX
+"Create a multi-step clinical intake extraction service parsing multi-turn transcripts into strict Pydantic medical schemas, flagging drug contraindications, enforcing schema validation, and routing low confidence.",COMPLEX
+"Review this zero-downtime database schema evolution and expand-and-contract deployment script for lock contention across foreign keys, deadlock vectors under concurrency, and automated recovery procedures.",COMPLEX
+"Build a configurable RBAC and scoped API-key rotation subsystem for an enterprise AI proxy including envelope encryption, per-team spend quotas, anomaly detection, and tamper-evident audit logging.",COMPLEX
+"Develop a comprehensive benchmark suite comparing prompt compression, semantic caching, and complexity routing across five synthetic workloads including statistical significance tests and Pareto curves.",COMPLEX
+"Design a real-time multi-region failover architecture overcoming DNS TTL caching, stale health probes, and thundering-herd retry amplification across heterogeneous cloud LLM providers.",COMPLEX
+"Implement a full-stack observability dashboard and REST analytics backend computing P50/P95/P99 latency distributions, escalation conversion rates, model attribution, and graceful offline degradation.",COMPLEX
+"Build a multi-agent code review pipeline orchestrating static AST analysis, taint tracking, diff summarization, automated patch synthesis, and deterministic sandbox test verification.",COMPLEX
+"Write a parser and validator for nested YAML routing policies enforcing acyclic fallback graphs, weight normalization, capability monotonicity across tiers, and strict budget invariants with line diagnostics.",COMPLEX
+"Implement a privacy-preserving analytics pipeline capturing SHA-256 prompt hashes, structural feature vectors, confidence calibration curves, and automated PII scrubbing prior to persistence.",COMPLEX
+"Prove mathematically why greedy per-request cost minimization violates global SLA tail-latency targets under non-linear M/M/1 queueing congestion, and derive a hysteresis-aware Lyapunov drift-plus-penalty policy with formal stability guarantees.",REASONING
+"Solve this formal logic puzzle step by step: Three engineers A, B, and C each work on exactly one subsystem (router, verifier, cache) and know whether the deployment passed; reconstruct every valid truth assignment under epistemic constraints and prove uniqueness.",REASONING
+"Derive the exact asymptotic competitive ratio and lower bound for an online knapsack routing problem where request values and token weights arrive adversarially over finite horizons without preemption.",REASONING
+"Formulate the Lagrangian dual relaxation for multi-objective LLM routing under hard monthly spend budgets and P99 latency constraints, prove strong duality conditions, and analyze complementary slackness when providers go offline.",REASONING
+"Prove by strong induction and counterexample analysis why Raft leader completeness plus Log Matching guarantees state-machine safety across arbitrary network partitions and split-brain term changes.",REASONING
+"Given five mutually constrained probabilistic propositions about sensor reliability, apply Bayes' theorem rigorously to compute the posterior failure probability and identify whether conditional independence assumptions fail.",REASONING
+"Analyze this distributed two-phase commit protocol under simultaneous coordinator crash and asynchronous message reordering; construct an explicit counterexample trace violating atomicity and prove how a three-phase consensus guard resolves it.",REASONING
+"Compare utilitarian, Rawlsian maximin, and Nash bargaining fairness criteria mathematically for multi-tenant GPU scheduling, derive Pareto efficiency conditions, and prove which axioms Arrow's or Nash's theorem preserves.",REASONING
+"Derive the closed-form expectation and variance of total waiting time under exponential backoff with full jitter vs equal jitter, and prove why full jitter strictly minimizes collision contention under N contending workers.",REASONING
+"Evaluate carefully whether two-envelope paradox switching increases expected utility under proper vs improper prior distributions; present a formal measure-theoretic proof resolving the apparent contradiction.",REASONING
+"A clockwork lock has four interdependent modular congruences mod 7, 11, 13, and 17 with non-coprime perturbation constraints; solve for the smallest positive integer solution using the Chinese Remainder Theorem and prove uniqueness modulo the LCM.",REASONING
+"Prove formally why Fisher's exact test, chi-square asymptotics, and McNemar's paired test can yield conflicting p-values on classifier error matrices, derive the variance assumptions behind each, and determine which test is valid for dependent routed runs.",REASONING
+"Construct a rigorous proof of Arrow's impossibility theorem for ranked model-preference aggregation across accuracy, latency, and cost criteria, explaining precisely how IIA and non-dictatorship conflict.",REASONING
+"Derive the Bellman optimality equations for dynamic confidence-threshold adjustment modeled as a constrained Markov Decision Process minimizing expected cost subject to an accuracy floor.",REASONING
+"Analyze how correlated label noise from automated LLM escalations introduces bias into empirical risk minimization; prove conditions on noise transition matrices under which loss correction restores Fisher consistency.",REASONING
+"Solve the dining philosophers deadlock scenario under asymmetric resource ordering vs Chandy-Misra hygienic token passing; formally verify absence of livelock and starvation using temporal logic invariants.",REASONING
+"Evaluate counterfactual causal inference assumptions (positivity, SUTVA, ignorability) when estimating true cost savings of routed traffic versus always-strongest baseline models from observational gateway logs.",REASONING
+"Determine logically whether all 4 statements in this self-referential epistemic paradox can hold consistently in first-order vs modal logic S5, and prove which axiom causes inconsistency.",REASONING
+"Prove by contradiction that no deterministic wait-free consensus protocol using only atomic read/write registers can solve binary agreement among N>=2 asynchronous processes susceptible to even one crash failure.",REASONING
+"Analyze this Bayesian Decision Theory problem: when low classifier confidence triggers either immediate escalation or cheap-first verification, derive the exact closed-form Bayes-optimal confidence cutoff in terms of false-escalation and retry costs.",REASONING
+"Analyze the game-theoretic equilibrium of two competing API providers setting dynamic per-token prices under capacity constraints; solve for the symmetric Nash equilibrium using Bertrand-Edgeworth best-response calculus.",REASONING
+"Derive the KL-divergence upper bound on Population Stability Index (PSI) shift before classifier accuracy can degrade by more than epsilon, assuming bounded likelihood ratios across latent prompt clusters.",REASONING
+"A prisoner-and-hat riddle with 100 agents in a line and finite-field parity strategies can guarantee at least 99 survivors, yet explore what happens when one Byzantine agent lies randomly; prove the optimal survival bound.",REASONING
+"Analyze mathematically why naive quantile averaging across shards yields biased P95 latency estimates and prove the worst-case approximation error bound of t-digest versus GK summaries.",REASONING
+"Compare Gödel's incompleteness framework with Rice's theorem on semantic properties of partial recursive functions; demonstrate formally why general automated program-correctness verification over arbitrary prompt code is undecidable.",REASONING

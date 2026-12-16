@@ -1,0 +1,172 @@
+{
+  "trained_at": "2026-12-15T18:15:42.076986+00:00",
+  "dataset_path": "classifier\\seed_prompts.csv",
+  "dataset_rows": 158,
+  "train_rows": 118,
+  "val_rows": 40,
+  "active_model_name": "tfidf_logreg",
+  "validation_metrics": {
+    "accuracy": 0.975,
+    "macro_f1": 0.9752,
+    "weighted_f1": 0.9749,
+    "confusion_matrix": {
+      "labels": [
+        "simple",
+        "medium",
+        "complex"
+      ],
+      "matrix": [
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          1,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          13
+        ]
+      ]
+    },
+    "per_class": {
+      "simple": {
+        "precision": 0.9333,
+        "recall": 1.0,
+        "f1": 0.9655,
+        "support": 14
+      },
+      "medium": {
+        "precision": 1.0,
+        "recall": 0.9231,
+        "f1": 0.96,
+        "support": 13
+      },
+      "complex": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 13
+      }
+    }
+  },
+  "cv_macro_f1": 0.975,
+  "comparison": {
+    "tfidf_logreg": {
+      "cv_macro_f1": 0.975,
+      "cv_std": 0.0333,
+      "validation": {
+        "accuracy": 0.975,
+        "macro_f1": 0.9752,
+        "weighted_f1": 0.9749,
+        "confusion_matrix": {
+          "labels": [
+            "simple",
+            "medium",
+            "complex"
+          ],
+          "matrix": [
+            [
+              14,
+              0,
+              0
+            ],
+            [
+              1,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              13
+            ]
+          ]
+        },
+        "per_class": {
+          "simple": {
+            "precision": 0.9333,
+            "recall": 1.0,
+            "f1": 0.9655,
+            "support": 14
+          },
+          "medium": {
+            "precision": 1.0,
+            "recall": 0.9231,
+            "f1": 0.96,
+            "support": 13
+          },
+          "complex": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 13
+          }
+        }
+      }
+    },
+    "tfidf_random_forest": {
+      "cv_macro_f1": 0.9742,
+      "cv_std": 0.0211,
+      "validation": {
+        "accuracy": 0.975,
+        "macro_f1": 0.9752,
+        "weighted_f1": 0.9749,
+        "confusion_matrix": {
+          "labels": [
+            "simple",
+            "medium",
+            "complex"
+          ],
+          "matrix": [
+            [
+              14,
+              0,
+              0
+            ],
+            [
+              1,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              13
+            ]
+          ]
+        },
+        "per_class": {
+          "simple": {
+            "precision": 0.9333,
+            "recall": 1.0,
+            "f1": 0.9655,
+            "support": 14
+          },
+          "medium": {
+            "precision": 1.0,
+            "recall": 0.9231,
+            "f1": 0.96,
+            "support": 13
+          },
+          "complex": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 13
+          }
+        }
+      }
+    }
+  },
+  "inference_latency_ms": {
+    "mean": 2.693,
+    "p95": 4.138,
+    "max": 5.26
+  },
+  "artifact_path": "classifier\\artifacts\\complexity_classifier.joblib"
+}

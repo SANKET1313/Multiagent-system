@@ -1,0 +1,1 @@
+.venv/echo .envecho __pycache__/echo *.py[cod]echo .pytest_cache/echo .coverageecho .playground_state.jsonecho data/*.dbecho frontend/node_modules/echo frontend/dist/

@@ -1,0 +1,166 @@
+{
+  "version": "v20261214062242",
+  "trained_at": "2026-12-14T06:22:43.055401+00:00",
+  "active_model_name": "random_forest",
+  "dataset_rows": 150,
+  "feedback_records_used": 0,
+  "metrics": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "confusion_matrix": {
+      "labels": [
+        "simple",
+        "moderate",
+        "complex"
+      ],
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "per_class": {
+      "simple": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 13
+      },
+      "moderate": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 13
+      },
+      "complex": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      }
+    }
+  },
+  "cv_macro_f1": 0.9814,
+  "comparison": {
+    "logistic_regression": {
+      "cv_macro_f1": 0.9537,
+      "validation_metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "confusion_matrix": {
+          "labels": [
+            "simple",
+            "moderate",
+            "complex"
+          ],
+          "matrix": [
+            [
+              13,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              0
+            ],
+            [
+              0,
+              0,
+              12
+            ]
+          ]
+        },
+        "per_class": {
+          "simple": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 13
+          },
+          "moderate": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 13
+          },
+          "complex": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          }
+        }
+      }
+    },
+    "random_forest": {
+      "cv_macro_f1": 0.9814,
+      "validation_metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "confusion_matrix": {
+          "labels": [
+            "simple",
+            "moderate",
+            "complex"
+          ],
+          "matrix": [
+            [
+              13,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              0
+            ],
+            [
+              0,
+              0,
+              12
+            ]
+          ]
+        },
+        "per_class": {
+          "simple": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 13
+          },
+          "moderate": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 13
+          },
+          "complex": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          }
+        }
+      }
+    }
+  },
+  "promoted": true,
+  "gate_reason": "Initial model promotion.",
+  "artifact_path": "data\\models\\versions\\complexity_classifier_v20261214062242.joblib"
+}

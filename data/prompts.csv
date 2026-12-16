@@ -1,0 +1,151 @@
+prompt,task_type,require_json,input_message_count,complexity
+"What is the capital of France?",qa,false,1,simple
+"Define photosynthesis in one sentence.",qa,false,1,simple
+"Convert 100 USD to EUR roughly.",general,false,1,simple
+"List three primary colors.",qa,false,1,simple
+"Who wrote Pride and Prejudice?",qa,false,1,simple
+"What does HTTP stand for?",qa,false,1,simple
+"Say hello in Spanish and Japanese.",general,false,1,simple
+"What is 15 multiplied by 12?",qa,false,1,simple
+"Give me a one-line synonym for happy.",general,false,1,simple
+"What is the boiling point of water in Celsius?",qa,false,1,simple
+"Summarize: Python is a high-level language created by Guido van Rossum.",summarization,false,1,simple
+"What is the largest planet in our solar system?",qa,false,1,simple
+"Translate good morning to French.",general,false,1,simple
+"Name two renewable energy sources.",qa,false,1,simple
+"What year did World War II end?",qa,false,1,simple
+"Give a short motivational quote.",creative,false,1,simple
+"What is the chemical symbol for gold?",qa,false,1,simple
+"How many days are in a leap year?",qa,false,1,simple
+"What does SQL stand for?",qa,false,1,simple
+"Define latency in networking briefly.",qa,false,1,simple
+"Name the five oceans.",qa,false,1,simple
+"What is the square root of 144?",qa,false,1,simple
+"Write a haiku about autumn leaves.",creative,false,1,simple
+"What port does HTTPS use by default?",qa,false,1,simple
+"Give a short definition of recursion.",qa,false,1,simple
+"Who painted the Mona Lisa?",qa,false,1,simple
+"What is the currency of Japan?",qa,false,1,simple
+"List three fruits rich in vitamin C.",qa,false,1,simple
+"What is the speed of light approximately?",qa,false,1,simple
+"Spell chrysanthemum.",general,false,1,simple
+"Write a friendly welcome email to a new teammate.",creative,false,1,simple
+"What does JSON stand for?",qa,false,1,simple
+"Name three sorting algorithms.",qa,false,1,simple
+"What is the freezing point of water in Fahrenheit?",qa,false,1,simple
+"Give one example of an adjective.",qa,false,1,simple
+"Translate thank you to German.",general,false,1,simple
+"What is the main gas in Earth's atmosphere?",qa,false,1,simple
+"Name two cloud providers.",qa,false,1,simple
+"What is an API endpoint?",qa,false,1,simple
+"Write a one-sentence product tagline for a coffee shop.",creative,false,1,simple
+"What is the smallest prime number?",qa,false,1,simple
+"List four seasons of the year.",qa,false,1,simple
+"What does CPU stand for?",qa,false,1,simple
+"Give a quick example of a palindrome.",general,false,1,simple
+"How many continents are there?",qa,false,1,simple
+"What is the opposite of synchronous?",qa,false,1,simple
+"Name the author of 1984.",qa,false,1,simple
+"Give a short tip for better sleep.",general,false,1,simple
+"What is Git used for?",qa,false,1,simple
+"Write a polite out-of-office reply.",creative,false,1,simple
+"Summarize the following customer support email in 3 bullet points and highlight the requested refund amount. Context: Customer Alice wrote that order #4921 arrived damaged and requested a full refund of $49.99 before Friday.",summarization,false,2,moderate
+"Extract the company name, invoice total, and due date from this text and return valid JSON with keys company, total, due_date.",extraction,true,1,moderate
+"Write a Python function to validate email addresses using regex and include at least two unit test cases.",coding,false,1,moderate
+"Compare REST and GraphQL for a mobile app backend. Focus on caching, payload size, and developer ergonomics.",reasoning,false,2,moderate
+"Convert this CSV snippet into a JSON array of objects with fields name, role, and department. Ensure null values are preserved.",extraction,true,1,moderate
+"Explain how exponential backoff with jitter prevents thundering herd problems in distributed systems. Keep it under 200 words.",reasoning,false,1,moderate
+"Write a SQL query to find the top 5 customers by total spend in the last 90 days from orders and customers tables.",coding,false,1,moderate
+"Draft a 3-paragraph release announcement for v2.0 of our analytics CLI. Mention faster startup and YAML config support.",creative,false,2,moderate
+"Extract all person names, dates, and action items from the meeting notes below as structured JSON.",extraction,true,2,moderate
+"Refactor this Python loop to use list comprehension and explain why it improves readability: result = [] for x in items: if x > 0: result.append(x * 2)",coding,false,1,moderate
+"Compare PostgreSQL and SQLite for an MVP web service. Include 4 pros and cons for each.",reasoning,false,1,moderate
+"Summarize the key differences between Logistic Regression and Random Forest for tabular classification tasks.",summarization,false,1,moderate
+"Write a Dockerfile for a FastAPI app using Python 3.12 slim image and non-root user. Must expose port 8000.",coding,false,1,moderate
+"Parse this server log line into JSON containing timestamp, severity, service, and message fields.",extraction,true,1,moderate
+"Explain the trade-offs between synchronous and asynchronous verification in an API gateway.",reasoning,false,2,moderate
+"Generate 5 realistic QA test cases for a password reset flow, formatted as a markdown table with columns ID, Precondition, Steps, Expected Result.",general,false,1,moderate
+"Write a bash script that checks disk usage and alerts if any mount exceeds 85 percent. Include error handling.",coding,false,1,moderate
+"Summarize this quarterly update into an executive brief with sections: Wins, Risks, Next Steps.",summarization,false,2,moderate
+"Extract product SKU, quantity, and shipping address from the following order confirmation text in JSON format.",extraction,true,1,moderate
+"Debug why this async Python function blocks the event loop and provide the corrected version using asyncio.",coding,false,2,moderate
+"Compare Docker Compose and Kubernetes for a 3-service prototype. List when to migrate.",reasoning,false,1,moderate
+"Write a Pydantic v2 model with custom validator ensuring start_date is strictly before end_date.",coding,false,1,moderate
+"Analyze the sentiment and key complaints in these three product reviews and return structured JSON.",extraction,true,2,moderate
+"Explain how JWT refresh tokens work and list 3 security best practices when storing them.",reasoning,false,1,moderate
+"Write a Python helper to compute P95 latency from a list of float durations without external libraries.",coding,false,1,moderate
+"Summarize the attached incident timeline and identify the primary contributing factor.",summarization,false,2,moderate
+"Create a YAML configuration schema for rate limiting per API tier with sensible defaults.",general,false,1,moderate
+"Write a unit test using pytest fixtures and monkeypatch to test an HTTP client timeout.",coding,false,1,moderate
+"Compare Redis and in-memory caching for a single-instance FastAPI service.",reasoning,false,1,moderate
+"Extract structured entity mentions (org, location, metric) as JSON from this earnings call excerpt.",extraction,true,2,moderate
+"Explain the difference between precision, recall, and macro F1 on imbalanced datasets with a numeric example.",reasoning,false,1,moderate
+"Write a Python function to redact sensitive keys like api_key and token recursively from nested dictionaries.",coding,false,1,moderate
+"Draft a concise postmortem summary for a 15-minute database lock outage with 3 follow-up action items.",summarization,false,2,moderate
+"Generate a SQLAlchemy 2.0 query to aggregate daily cost and request count grouped by provider.",coding,false,1,moderate
+"Evaluate whether rule-based fallback is better than failing closed for a prompt complexity classifier.",reasoning,false,1,moderate
+"Extract skills, years of experience, and education from this resume snippet into JSON.",extraction,true,1,moderate
+"Write a Streamlit component snippet that displays KPI metrics and handles empty DataFrame gracefully.",coding,false,1,moderate
+"Compare L1 and L2 regularization in logistic regression and when each should be preferred.",reasoning,false,1,moderate
+"Summarize this API specification into endpoint path, HTTP method, auth requirement, and purpose.",summarization,false,2,moderate
+"Write an async retry wrapper with exponential backoff that only retries transient HTTP 429 and 5xx errors.",coding,false,1,moderate
+"Extract contract renewal date, penalty clause, and notice period from this clause into JSON.",extraction,true,2,moderate
+"Explain how WAL mode improves SQLite concurrency for FastAPI background tasks.",reasoning,false,1,moderate
+"Write a Python CLI script using argparse to train and evaluate a scikit-learn classifier from CSV.",coding,false,1,moderate
+"Compare Anthropic Claude, OpenAI GPT, and local Ollama models along latency, cost, and privacy dimensions.",reasoning,false,2,moderate
+"Summarize these 4 bug reports and group them by root subsystem in markdown.",summarization,false,2,moderate
+"Write a SQL migration adding an index on created_at and prompt_hash without locking reads.",coding,false,1,moderate
+"Extract structured medication name, dosage, and frequency from clinical notes in JSON format.",extraction,true,1,moderate
+"Explain why cross-provider failover needs normalized error codes across heterogeneous LLM APIs.",reasoning,false,1,moderate
+"Draft a technical onboarding checklist for a backend engineer joining an AI gateway team.",general,false,1,moderate
+"Compare macro-averaging vs weighted-averaging for multi-class classification evaluation.",reasoning,false,1,moderate
+"Design a production-ready multi-agent LLM routing gateway architecture with step-by-step data flow, failure modes, database schema, security boundaries, and trade-offs between a modular monolith and microservices. Include explicit capacity estimates, observability metrics, and a phased migration strategy.",reasoning,false,3,complex
+"Implement a complete Python module for multi-criteria LLM routing optimization that balances capability alignment, token cost, historical P95 latency, and provider health. Must support configurable weights, strict budget and latency constraints, deterministic tie-breaking, fallback chains, and comprehensive unit tests covering edge cases.",coding,false,2,complex
+"Analyze the following multi-service architecture incident log, correlate timestamps across the API gateway, Redis cache, and PostgreSQL replica, derive the exact root cause chain, evaluate three remediation options with quantitative trade-offs, and produce a formal RCA JSON report with required fields root_cause, timeline, remediations, and risk_matrix.",reasoning,true,4,complex
+"Architect an end-to-end active learning and model retraining pipeline for prompt complexity classification. Explain step-by-step how verification failures and escalations feed into labeled feedback, how dataset drift is detected, how candidate Logistic Regression and Random Forest models are compared via stratified cross-validation, and define strict non-regression promotion gates.",reasoning,false,3,complex
+"Given this 600-word legal and technical SLA document, extract all service availability guarantees, penalty tiers, exclusion clauses, escalation timelines, and compliance obligations into a nested JSON schema. Validate every extracted field, flag ambiguities, and prove whether the vendor meets a 99.95% uptime requirement under regional outage scenarios.",extraction,true,3,complex
+"Write a distributed rate limiter and circuit breaker in Python using asyncio that handles sliding-window quotas per tenant, half-open recovery probes, exponential backoff with full jitter, and thread-safe state transitions. Include detailed reasoning about race conditions and edge cases under burst traffic.",coding,false,2,complex
+"Perform a deep comparative evaluation of three cloud deployment architectures for a multi-tenant AI inference gateway: Kubernetes with Karpenter, ECS Fargate, and Cloud Run. Analyze cold start latency, GPU/CPU cost modeling at 10M requests/month, secret management, zero-downtime rollouts, and compliance isolation. Provide a decision matrix.",reasoning,false,3,complex
+"Debug and refactor the following asynchronous orchestration pipeline that suffers from SQLite database locks, orphaned background tasks, and silent exception swallowing. Explain each concurrency bug step-by-step, rewrite the coordinator, repository, and session lifecycle with proper context management, and verify idempotency under retries.",coding,false,3,complex
+"Formulate a mathematical optimization model for dynamic LLM routing under hard monthly budget caps and per-request SLA latency percentiles. Derive the Lagrangian relaxation, explain how shadow prices adapt routing weights dynamically, and analyze edge cases when provider availability drops suddenly.",reasoning,false,2,complex
+"Build an end-to-end automated quality verification and escalation engine in Python. It must combine deterministic structural checks, JSON schema validation, task-specific heuristics, optional LLM-as-a-Judge scoring, bounded escalation loops, and immutable audit tracing. Return clean typed Pydantic schemas and handle partial provider failures.",coding,false,2,complex
+"Analyze this multi-file FastAPI codebase excerpt and perform a thorough security audit covering secret leakage, prompt privacy PII exposure, SQL injection vectors, SSRF via configurable base URLs, admin endpoint authorization bypasses, and denial-of-service risks. Output structured JSON findings with severity, evidence, and concrete code patches.",reasoning,true,4,complex
+"Synthesize a comprehensive migration plan from a single-process SQLite monolith to a horizontally scalable PostgreSQL and Redis Streams worker topology. Address schema evolution, dual-write verification, idempotent consumer design, dead-letter queues, backpressure handling, and rollback criteria step-by-step.",reasoning,false,3,complex
+"Implement a deterministic feature engineering and ML training pipeline in scikit-learn that extracts 16 linguistic and structural features from multi-turn chat conversations, benchmarks Logistic Regression against Random Forest with 5-fold stratified CV, computes macro F1 and confusion matrices, serializes versioned artifacts, and implements safe rule-based fallback.",coding,false,2,complex
+"Evaluate the following financial dataset anomaly report, cross-check revenue recognition rules under ASC 606, identify all five compliance discrepancies step-by-step, quantify the restatement impact per quarter, and output a validated JSON audit report with confidence intervals and remediation steps.",reasoning,true,3,complex
+"Design a zero-trust authentication and key rotation system for an enterprise multi-provider LLM proxy. Detail envelope encryption, scoped service tokens, audit logging without plaintext prompt leakage, anomaly detection on token spend spikes, and disaster recovery procedures.",reasoning,false,2,complex
+"Write a complete pytest integration and load-testing harness for an LLM routing gateway using mocked httpx transports to simulate 429 rate limits, socket timeouts, malformed JSON responses, quality verification failures, automatic cross-provider fallbacks, and bounded escalations. Assert exact database row states across 6 tables.",coding,false,2,complex
+"Analyze these three competing microservices event schemas, detect all backward-compatibility breaking changes, propose an Avro/Protobuf schema evolution strategy with versioned consumers, and write a Python compatibility checker with comprehensive edge-case handling.",coding,false,3,complex
+"Conduct a rigorous root-cause diagnosis of why a Random Forest prompt classifier degrades in production due to covariate shift and label noise from automated escalations. Derive monitoring metrics (PSI, KL divergence, calibration error), design a human-in-the-loop review queue, and specify automated rollback triggers.",reasoning,false,2,complex
+"Create a multi-step clinical triage and structured extraction pipeline that processes messy multi-turn patient intake transcripts, extracts standardized JSON medical entities, flags contraindications with explicit reasoning traces, enforces strict schema validation, and escalates low-confidence outputs.",extraction,true,3,complex
+"Design and implement an interactive Streamlit observability console backed by REST APIs that computes P50/P95 latencies, cost attribution by provider/model/complexity, counterfactual savings against highest-tier models, escalation funnel diagnostics, and gracefully handles partial API outages.",coding,false,2,complex
+"Prove mathematically why greedy per-request cost minimization can violate global SLA latency targets when provider queues exhibit non-linear M/M/1 congestion, and propose a hysteresis-aware routing score with stability guarantees.",reasoning,false,2,complex
+"Refactor a legacy synchronous Flask monolith into an asynchronous FastAPI modular monolith with repository pattern, dependency injection, structured JSON logging with correlation IDs, WAL-mode SQLite persistence, and Docker Compose multi-container orchestration.",coding,false,3,complex
+"Evaluate this 500-line Terraform and Kubernetes manifest set for production readiness across IAM least privilege, network policies, pod disruption budgets, secret encryption at rest, and autoscaling thresholds. Return structured JSON remediation items prioritized by blast radius.",reasoning,true,3,complex
+"Develop a comprehensive benchmark suite comparing prompt compression, semantic caching, and complexity-based model routing across 5 workload profiles. Define exact evaluation methodology, statistical significance tests, cost-quality Pareto frontier analysis, and reproducibility checklist.",reasoning,false,2,complex
+"Given the following multi-turn debugging transcript and stack traces from asyncio, SQLAlchemy, and httpx, diagnose all interacting failure modes, explain why connection pool exhaustion occurred alongside retry amplification, and provide a complete patched implementation with circuit-breaking.",coding,false,4,complex
+"Architect an observability and tracing subsystem for multi-agent workflows that captures per-agent latency spans, token accounting, routing candidate matrices, verification failure taxonomies, and PII-redacted structured logs compliant with SOC2 audit requirements.",reasoning,false,2,complex
+"Write a Python parser and validator for nested YAML routing policies that enforces weight normalization, acyclic fallback graphs, model capability monotonicity across tiers, and budget sanity checks, emitting actionable line-level diagnostics.",coding,false,2,complex
+"Analyze the trade-offs of LLM-as-a-Judge verification vs deterministic rule-based validators in high-throughput production gateways. Model the added latency, secondary token cost, judge bias modes, and design a hybrid sampling escalation policy.",reasoning,false,2,complex
+"Implement a multi-stage ETL data quality pipeline in Python that ingests raw telemetry events, deduplicates by correlation ID, computes rolling latency quantiles and cost savings, validates invariants against SQLite aggregates, and exports audit-ready reports.",coding,false,2,complex
+"Synthesize a complete technical specification for an enterprise AI FinOps platform covering chargeback attribution, anomaly alerting, model deprecation workflows, prompt privacy hashing, and multi-region failover with quantitative SLO targets.",reasoning,false,3,complex
+"Design and prove correctness of a bounded retry and cross-provider failover state machine ensuring no duplicate billing records, strict adherence to max_retries and max_fallbacks, accurate per-attempt routing_events logging, and deterministic error normalization.",coding,false,2,complex
+"Evaluate three multi-objective optimization formulations (weighted sum, epsilon-constraint, lexicographic) for LLM model selection across capability, cost, latency, and availability. Derive sensitivity bounds and recommend one with rigorous justification.",reasoning,false,2,complex
+"Extract and reconcile conflicting requirements across these 4 product requirement documents, produce a dependency graph, identify hidden security and compliance risks, and generate a validated JSON implementation roadmap with effort estimates.",extraction,true,4,complex
+"Build an asynchronous background verification worker in Python that drains verification queues safely on shutdown, supports configurable LLM judge fallback, persists detailed check results, and triggers bounded model escalation without blocking client responses.",coding,false,2,complex
+"Analyze how prompt injection attacks could manipulate an automated prompt complexity classifier to force cheap or expensive routing, and design defensive feature normalization and anomaly guardrails.",reasoning,false,2,complex
+"Write a complete SQL and Python analytics engine for computing counterfactual cost savings, provider error rates, verification pass rates, escalation conversion rates, and classifier calibration curves over arbitrary filtered time windows.",coding,false,2,complex
+"Compare and contrast 4 approaches to handling schema drift in structured JSON extraction pipelines (constrained decoding, retry-with-repair, Pydantic validation + escalation, fine-tuned small models) across latency, accuracy, and cost.",reasoning,false,2,complex
+"Design a reproducible ML evaluation harness for prompt complexity models including stratified splitting, learning curves, confusion matrices, calibration plots, McNemar's test for model comparison, and automated promotion gating.",coding,false,2,complex
+"Diagnose a multi-region failover failure where DNS TTL caching, stale health checks, and retry storms caused cascading outages across OpenAI and Anthropic adapters. Propose a comprehensive resilience architecture.",reasoning,false,3,complex
+"Implement an end-to-end FastAPI request lifecycle coordinator orchestrating triage, routing, execution, observability tracing, asynchronous verification, escalation, and learning feedback capture with strict separation of concerns.",coding,false,2,complex
+"Perform a thorough cost-benefit and risk analysis of deploying local Ollama models on dedicated GPU instances versus serverless API endpoints across varying traffic seasonality, concurrency spikes, and compliance constraints.",reasoning,false,2,complex
+"Write a multi-threaded and async load generator in Python that simulates realistic mixed traffic (40% simple, 40% moderate, 20% complex) with injected provider faults, measures P50/P95/P99 end-to-end latency, and verifies zero lost audit records.",coding,false,2,complex
+"Analyze these complex distributed consensus edge cases involving split-brain leader election, fencing tokens, and clock skew, and provide formal step-by-step proofs for safety and liveness guarantees.",reasoning,false,2,complex
+"Design a structured JSON schema validator and repair pipeline for multi-nested financial extraction outputs that handles missing required fields, type coercions, partial truncation, and automated escalation triggers.",coding,false,2,complex
+"Evaluate how token estimation errors impact budget-constrained routing in long-context RAG workloads, derive safety margin heuristics, and design pre-flight context truncation and fallback policies.",reasoning,false,2,complex
+"Create a production deployment blueprint using Docker multi-stage builds, non-root containers, health checks, persistent volumes, environment secret injection, and graceful SIGTERM handling for FastAPI and Streamlit.",coding,false,2,complex
+"Audit this multi-agent prompt routing policy for fairness, cost leakage, silent failure modes, and feedback loop amplification bias, then deliver a concrete prioritized remediation plan in JSON format.",reasoning,true,3,complex
+"Develop a comprehensive regression test suite covering feature extraction invariants, classifier fallback triggers, budget and latency pruning, retry backoff timing, escalation bounds, and dashboard metric consistency against SQLite.",coding,false,2,complex
+"Formulate a rigorous migration and testing strategy for upgrading an AI gateway's classification model without disrupting active traffic, including shadow scoring, canary metrics, and automated rollback.",reasoning,false,2,complex
+"Design a privacy-preserving telemetry architecture that enables offline classifier retraining and quality auditing using SHA-256 prompt hashes and structural feature vectors without ever storing raw user PII.",reasoning,false,2,complex

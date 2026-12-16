@@ -1,0 +1,208 @@
+# Routing, Optimization, Verification, Escalation, and Privacy Configuration
+
+scoring_weights:
+  capability: 0.40
+  cost: 0.30
+  latency: 0.20
+  availability: 0.10
+
+complexity_tiers:
+  simple:
+    target_capability: 0.35
+    min_capability: 0.20
+    max_capability: 0.75
+    default_expected_output_tokens: 150
+  moderate:
+    target_capability: 0.68
+    min_capability: 0.50
+    max_capability: 0.92
+    default_expected_output_tokens: 400
+  complex:
+    target_capability: 0.90
+    min_capability: 0.78
+    max_capability: 1.00
+    default_expected_output_tokens: 900
+
+task_requirements:
+  general:
+    min_capability: 0.20
+    require_json: false
+    require_reasoning: false
+  qa:
+    min_capability: 0.25
+    require_json: false
+    require_reasoning: false
+  summarization:
+    min_capability: 0.35
+    require_json: false
+    require_reasoning: false
+  extraction:
+    min_capability: 0.50
+    require_json: true
+    require_reasoning: false
+  coding:
+    min_capability: 0.65
+    require_json: false
+    require_reasoning: true
+  reasoning:
+    min_capability: 0.75
+    require_json: false
+    require_reasoning: true
+  creative:
+    min_capability: 0.45
+    require_json: false
+    require_reasoning: false
+
+constraints:
+  default_max_budget_usd: 0.25
+  default_max_latency_ms: 15000
+  prefer_local_for_simple: false
+
+retry_and_fallback:
+  max_retries: 2
+  max_fallbacks: 2
+  retry_base_delay_seconds: 0.25
+  retry_max_delay_seconds: 2.0
+  timeout_seconds: 30.0
+
+verification:
+  async_verification: true
+  quality_threshold: 0.70
+  min_response_length: 10
+  max_response_length: 32000
+  require_json_for_tasks:
+    - extraction
+  llm_judge_enabled: false
+  llm_judge_weight: 0.25
+
+escalation:
+  enabled: true
+  max_escalations_per_request: 1
+  escalate_on_empty: true
+  escalate_on_invalid_json: true
+  escalate_on_missing_fields: true
+  min_capability_bump: 0.15
+
+privacy:
+  store_raw_prompt: false
+  log_raw_prompt: false
+  hash_algorithm: sha256
+
+classifier:
+  min_confidence_for_ml: 0.45
+  fallback_enabled: true
+  retrain_min_accuracy: 0.75
+  retrain_min_f1: 0.72
+  max_accuracy_drop_tolerance: 0.02
+
+litellm_routing:
+  mode: classifier            # classifier | litellm_auto
+  confidence_threshold: 0.60  # escalate one tier up when classifier confidence < threshold
+  num_retries: 2
+  timeout_seconds: 30.0
+  cooldown_time_seconds: 60.0
+  routing_strategy: simple-shuffle
+  fallback_on_unsupported_params: true
+  default_tier: medium
+  strongest_tier: complex
+
+  tiers:
+    simple:
+      alias: tier-simple
+      cost_tier: 1
+      primary: ollama/llama3.2:3b
+      fallbacks:
+        - openai/gpt-4o-mini
+        - anthropic/claude-3-5-haiku-latest
+    medium:
+      alias: tier-medium
+      cost_tier: 2
+      primary: openai/gpt-4o-mini
+      fallbacks:
+        - anthropic/claude-3-5-haiku-latest
+        - ollama/qwen2.5:14b
+    complex:
+      alias: tier-complex
+      cost_tier: 3
+      primary: anthropic/claude-3-7-sonnet-latest
+      fallbacks:
+        - openai/gpt-4o
+
+  models:
+    ollama/llama3.2:3b:
+      provider: ollama
+      litellm_model: ollama/llama3.2:3b
+      api_base_env: OLLAMA_BASE_URL
+    ollama/qwen2.5:14b:
+      provider: ollama
+      litellm_model: ollama/qwen2.5:14b
+      api_base_env: OLLAMA_BASE_URL
+    openai/gpt-4o-mini:
+      provider: openai
+      litellm_model: openai/gpt-4o-mini
+      api_key_env: OPENAI_API_KEY
+      cost_map_key: gpt-4o-mini
+    anthropic/claude-3-5-haiku-latest:
+      provider: anthropic
+      litellm_model: anthropic/claude-3-5-haiku-latest
+      api_key_env: ANTHROPIC_API_KEY
+      cost_map_key: anthropic.claude-3-5-haiku-20241022-v1:0
+      input_cost_per_1m_usd: 0.80
+      output_cost_per_1m_usd: 4.00
+    openai/gpt-4o:
+      provider: openai
+      litellm_model: openai/gpt-4o
+      api_key_env: OPENAI_API_KEY
+      cost_map_key: gpt-4o
+    anthropic/claude-3-7-sonnet-latest:
+      provider: anthropic
+      litellm_model: anthropic/claude-3-7-sonnet-latest
+      api_key_env: ANTHROPIC_API_KEY
+      cost_map_key: anthropic.claude-3-7-sonnet-20250219-v1:0
+      input_cost_per_1m_usd: 3.00
+      output_cost_per_1m_usd: 15.00
+
+playground_routing:
+  auto_routing_default: true
+  safe_default_model: openai/gpt-4o-mini
+  prefer_available_credentials: false
+  max_fallbacks: 3
+  timeout_seconds: 30.0
+  categories:
+    SIMPLE:
+      label: Economical / Fast Model
+      primary: ollama/llama3.2:3b
+      fallbacks:
+        - openai/gpt-4o-mini
+        - anthropic/claude-3-5-haiku-latest
+      require_reasoning: false
+      min_capability: 0.25
+      expected_output_tokens: 250
+    MEDIUM:
+      label: Balanced Model
+      primary: openai/gpt-4o-mini
+      fallbacks:
+        - anthropic/claude-3-5-haiku-latest
+        - ollama/qwen2.5:14b
+      require_reasoning: false
+      min_capability: 0.50
+      expected_output_tokens: 600
+    COMPLEX:
+      label: Advanced Model
+      primary: openai/gpt-4o
+      fallbacks:
+        - anthropic/claude-3-7-sonnet-latest
+        - ollama/qwen2.5:14b
+      require_reasoning: false
+      min_capability: 0.75
+      expected_output_tokens: 1200
+    REASONING:
+      label: High-Reasoning Model
+      primary: anthropic/claude-3-7-sonnet-latest
+      fallbacks:
+        - openai/gpt-4o
+        - ollama/qwen2.5:14b
+      require_reasoning: true
+      min_capability: 0.80
+      expected_output_tokens: 1600
+

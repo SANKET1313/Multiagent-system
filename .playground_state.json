@@ -1,0 +1,49 @@
+{
+  "settings": {
+    "model": "gpt-4o",
+    "auto_routing": true,
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "top_p": 0.25,
+    "system_prompt": "",
+    "search_enabled": true
+  },
+  "messages": [
+    {
+      "id": "50ded2dfa0d1479d947aa69967a7a67c",
+      "role": "user",
+      "content": "hi",
+      "timestamp": "12:48 pm",
+      "model": "llama3.2:3b",
+      "status": "ok",
+      "attachments": []
+    },
+    {
+      "id": "1d4a6d908f63439688cd86fbb2b62a46",
+      "role": "assistant",
+      "content": "**Missing credentials (`OPENAI_API_KEY`):** Configure `OPENAI_API_KEY` in `.env` or `.streamlit/secrets.toml` to call `gpt-4o`.\n\nGet an API key at https://platform.openai.com/api-keys",
+      "timestamp": "12:48 pm",
+      "model": "gpt-4o",
+      "status": "error",
+      "attachments": []
+    },
+    {
+      "id": "14423c3d47d04442b6008af2f983ee66",
+      "role": "user",
+      "content": "hi",
+      "timestamp": "3:04 pm",
+      "model": "gpt-4o",
+      "status": "ok",
+      "attachments": []
+    },
+    {
+      "id": "0c84e9227654451a8617cdfe0d74695b",
+      "role": "assistant",
+      "content": "**Missing credentials (`OPENAI_API_KEY`):** Configure `OPENAI_API_KEY` in `.env` or `.streamlit/secrets.toml` to call `gpt-4o`.\n\nGet an API key at https://platform.openai.com/api-keys",
+      "timestamp": "3:04 pm",
+      "model": "gpt-4o",
+      "status": "error",
+      "attachments": []
+    }
+  ]
+}

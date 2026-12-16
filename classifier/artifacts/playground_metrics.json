@@ -1,0 +1,236 @@
+{
+  "trained_at": "2026-12-16T06:21:35.457340+00:00",
+  "dataset_path": "classifier\\seed_prompts_4tier.csv",
+  "dataset_rows": 136,
+  "categories": [
+    "SIMPLE",
+    "MEDIUM",
+    "COMPLEX",
+    "REASONING"
+  ],
+  "active_model_name": "tfidf_4class_rf",
+  "cv_macro_f1": 0.9611,
+  "validation": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "confusion_matrix": [
+      [
+        11,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "report": {
+      "SIMPLE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 11.0
+      },
+      "MEDIUM": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 11.0
+      },
+      "COMPLEX": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "REASONING": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 34.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 34.0
+      }
+    }
+  },
+  "comparison": {
+    "tfidf_4class_logreg": {
+      "cv_macro_f1": 0.9324,
+      "cv_std": 0.0456,
+      "validation": {
+        "accuracy": 0.9412,
+        "macro_f1": 0.9143,
+        "confusion_matrix": [
+          [
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            11,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "report": {
+          "SIMPLE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 11.0
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 11.0
+          },
+          "COMPLEX": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 6.0
+          },
+          "REASONING": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 6.0
+          },
+          "accuracy": 0.9411764705882353,
+          "macro avg": {
+            "precision": 0.9375,
+            "recall": 0.9166666666666666,
+            "f1-score": 0.9142857142857143,
+            "support": 34.0
+          },
+          "weighted avg": {
+            "precision": 0.9558823529411765,
+            "recall": 0.9411764705882353,
+            "f1-score": 0.9394957983193277,
+            "support": 34.0
+          }
+        }
+      }
+    },
+    "tfidf_4class_rf": {
+      "cv_macro_f1": 0.9611,
+      "cv_std": 0.0601,
+      "validation": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            11,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "report": {
+          "SIMPLE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 11.0
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 11.0
+          },
+          "COMPLEX": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+          },
+          "REASONING": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 34.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 34.0
+          }
+        }
+      }
+    }
+  },
+  "inference_latency_ms": {
+    "mean": 5.832,
+    "p95": 6.574,
+    "max": 8.725
+  },
+  "artifact_path": "classifier\\artifacts\\playground_complexity_classifier.joblib"
+}
